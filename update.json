@@ -1,14 +1,14 @@
 {
-  "version": "v2.0",
-  "versionCode": 2,
-  "title": "ArcGram v2.0",
+  "version": "v3.0",
+  "versionCode": 3,
+  "title": "ArcGram v3.0",
   "changelog": [
     "Classic iOS-styled ArcGram Settings & dialogs",
     "Saved Posts Reminder (Offline alerts & Everyday mode)",
     "View hidden story mentions & persistent custom fonts"
   ],
   "downloadUrl": "https://t.me/ArcGramApp",
-  "checkIntervalHours": 6,
+  "checkIntervalHours": 0,
   "popupIntervalHours": 0,
   "allowSkip": true,
   "force": false
