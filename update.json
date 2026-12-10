@@ -1,0 +1,11 @@
+{
+  "version": "v2.0",
+  "versionCode": 2,
+  "title": "ArcGram v2.0",
+  "notes": "• Initial release notes",
+  "downloadUrl": "https://t.me/ArcGramApp",
+  "checkIntervalHours": 6,
+  "popupIntervalHours": 24,
+  "allowSkip": true,
+  "force": false
+}
